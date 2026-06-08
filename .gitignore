@@ -1,3 +1,28 @@
+## Maven
+target/
+**/target/
+
+## Build artifacts
+*.class
+*.jar
+*.war
+
+## IDE
+.idea/
+.vscode/
+*.iml
+
+## Logs
+*.log
+log/
+logs/
+
+## Test / generated
+/test-classes/
+generated-sources/
+
+## Local configuration (keep secrets out of repo)
+src/test/resources/config.properties
 target/
 .idea/
 .github/

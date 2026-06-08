@@ -3,12 +3,14 @@
 This is a small sample project demonstrating how to run Selenium tests on a cloud provider (BrowserStack) using Java, Maven and TestNG.
 
 ## Contents
+
 - Project: [pom.xml](pom.xml)
 - TestNG config: [testng.xml](testng.xml)
 - Example test: [src/test/java/com/browserstack/BrowserStackTest.java](src/test/java/com/browserstack/BrowserStackTest.java)
-- Configuration: [src/test/resources/config.properties](src/test/resources/config.properties)
+- Configuration: [src/test/resources/config.properties](src/test/resources/config.properties "jjienddd")
 
 ## Prerequisites
+
 - Java JDK 8+ installed
 - Apache Maven installed
 - A BrowserStack account (username and access key)
@@ -52,7 +54,14 @@ mvn test
 ```
 
 ## Troubleshooting
+
 - Ensure network access to BrowserStack endpoints is available.
 - Check `target/surefire-reports` and `target/test-classes/config.properties` for runtime outputs and the effective config used by tests.
+
+## Configuration
+
+- Copy `src/test/resources/config.properties.example` to `src/test/resources/config.properties` and fill in your values (especially `browserstack.username` and `browserstack.accessKey`).
+- Keep real credentials out of version control. This repository's `.gitignore` now excludes `src/test/resources/config.properties` so your local file won't be accidentally committed.
+- Alternatively, set environment variables `BROWSERSTACK_USERNAME` and `BROWSERSTACK_ACCESS_KEY` instead of editing files.
 
 ---

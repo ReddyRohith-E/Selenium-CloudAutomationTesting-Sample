@@ -1,0 +1,6 @@
+# Sample configuration for tests
+# Copy this file to src/test/resources/config.properties and fill in real values.
+
+# BrowserStack credentials (replace with real values)
+browserstack.username=YOUR_USERNAME
+browserstack.accessKey=YOUR_ACCESS_KEY
